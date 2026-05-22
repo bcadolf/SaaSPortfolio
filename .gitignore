@@ -84,3 +84,6 @@ tmp/
 
 # TypeScript
 *.tsbuildinfo
+
+#prisma 
+/app/generated/prisma
